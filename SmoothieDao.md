@@ -107,4 +107,10 @@ public class SmoothieDao implements Dao<Smoothie, Integer> {
             return new Smoothie(result.getInt("id"), result.getString("nimi"));
         }
     }
+
+    @Override
+    public void delete(Integer key) throws SQLException {
+        throw new UnsupportedOperationException("Not supported yet.");
+    }
+
 }
